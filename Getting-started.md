@@ -32,3 +32,4 @@ AssertThat("Hello world!").StartsWith("Hello");
 AssertThat(new int[] { 1, 2, 3 }).HasSize(3).ContainsExactlyInAnyOrder(2, 3, 1);
 AssertThat(someMock).HasInvoked(x => x.SomeStubbedFunction()).Once();
 ```
+**Continue reading:** [[Assertions]]
