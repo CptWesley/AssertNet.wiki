@@ -4,7 +4,7 @@
 This page will describe how you can write your first assertions.
 
 ### Downloads
-Start of by making sure you have read [[Installation]].
+Start of by making sure you have read [[Installation]] page.
 
 ### Usage
 Depending on the package selected add one of the following line to the top of your file:  
