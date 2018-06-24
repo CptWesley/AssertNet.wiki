@@ -1,1 +1,4 @@
-It is currently possible to add custom assertions to the AssertNET framework.
+[[Home]] > [[Extension]] > **Custom assertions**
+
+### Introduction
+This page describes how to create custom assertions and how to use them.
