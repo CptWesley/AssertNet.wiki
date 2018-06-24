@@ -247,3 +247,42 @@ AssertThat(str).IsNotNullOrEmpty(); // fails.
 AssertThat("").IsNotNullOrEmpty();  // fails.
 ```
 </p></details>
+
+<details><summary>HasSize(int)</summary><p>
+
+###### Description
+Checks if a string has exactly the given length.
+
+###### Examples
+
+```cs
+AssertThat("b").HasSize(1); // passes.
+AssertThat("b").HasSize(1); // fails.
+```
+</p></details>
+
+<details><summary>HasAtLeastSize(int)</summary><p>
+
+###### Description
+Checks if a string has at least the given length.
+
+###### Examples
+
+```cs
+AssertThat("cd").HasAtLeastSize(2); // passes.
+AssertThat("e").HasAtLeastSize(2);  // fails.
+```
+</p></details>
+
+<details><summary>HasAtMostSize(int)</summary><p>
+
+###### Description
+Checks if a string has at most the given length.
+
+###### Examples
+
+```cs
+AssertThat("fgh").HasAtMostSize(4);    // passes.
+AssertThat("ijklm").HasAtMostSize(4);  // fails.
+```
+</p></details>
