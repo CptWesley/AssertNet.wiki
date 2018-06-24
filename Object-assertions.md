@@ -150,3 +150,41 @@ AssertThat(str).IsNotExactlyInstanceOf(typeof(IEnumerable<int>));
 AssertThat(str).IsNotExactlyInstanceOf<IEnumerable<int>>();
 ```
 </p></details>
+
+<details><summary>IsIn(IEnumerable)</summary><p>
+
+###### Description
+Checks whether an object is in a given enumerable.
+
+###### Examples
+
+```cs
+IEnumerable<int> ints = new int[] { 1, 2, 3};
+AssertThat(2).IsIn(ints);
+```
+</p></details>
+
+<details><summary>IsNotIn(IEnumerable)</summary><p>
+
+###### Description
+Checks whether an object is not in a given enumerable.
+
+###### Examples
+
+```cs
+IEnumerable<int> ints = new int[] { 1, 2, 3};
+AssertThat(4).IsIn(ints);
+```
+</p></details>
+
+<details><summary>Satisfies(Func&lt;TTarget, bool&gt;)</summary><p>
+
+###### Description
+Checks whether an object satisfies a certain condition.
+
+###### Examples
+
+```cs
+AssertThat(4).Satisfies(x => x > 0);
+```
+</p></details>
