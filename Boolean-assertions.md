@@ -23,7 +23,6 @@ AssertThat(isOn).IsTrue();
 ```
 </p></details>
 
-### Assertions
 <details><summary>IsFalse()</summary><p>
 
 ###### Description
