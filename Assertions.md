@@ -26,3 +26,12 @@ AssertThat(someMock)
 	.HasInvoked(x => x.Stub1()).Once()
 	.HasInvoked(x => x.Stub2()).Never();
 ```
+
+### Custom messages
+It is possible to supply **optional** custom failure messages with the following syntax:
+```cs
+AssertThat(4)
+	.IsLesserThan(10, "Smaller than 10 assertion.")
+	.IsGreaterThan(0, "Greater than 0 assertion.")
+	.IsInRange(0, 10, "In range 0-10 assertion.");
+```
