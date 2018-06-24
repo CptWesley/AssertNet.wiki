@@ -8,3 +8,6 @@
   * [[Boolean assertions]]
 * [[Invocation assertions]]
 * [[Mock assertions]]
+
+### Introduction
+This page describes how you can write assertions using AssertNET.
