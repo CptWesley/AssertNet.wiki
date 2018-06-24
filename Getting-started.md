@@ -1,11 +1,10 @@
+[[Home]] > **Getting started**
+
+### Introduction
+This page will describe how you can start working with AssertNET.
+
 ### Downloads
-Currently there are four different NuGet packages available (for different testing frameworks):  
-[AssertNet.Xunit](https://www.nuget.org/packages/AssertNet.Xunit/)  
-[AssertNet.NUnit](https://www.nuget.org/packages/AssertNet.NUnit/)  
-[AssertNet.MSTest](https://www.nuget.org/packages/AssertNet.MSTest/)  
-[AssertNet.Moq](https://www.nuget.org/packages/AssertNet.Moq/)  
-  
-There is also a fifth NuGet package available: [AssertNet.Core](https://www.nuget.org/packages/AssertNet.Core/), which contains all implementations of the custom assertions. This package can be used for adding support to other .NET testing frameworks. More information about this will be available on the wiki.
+Start of by making sure you have read [[Installation]].
 
 ### Usage
 Grab one of the available version mentioned in the __Downloads__ section above.  
