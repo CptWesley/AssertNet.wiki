@@ -1,5 +1,5 @@
 [Home](https://github.com/CptWesley/AssertNET/wiki) > **Assertions**
-[[Home]]
+[Home]
 
 ### Subcategories
 * [Object assertions](https://github.com/CptWesley/AssertNET/wiki/Object-assertions)
