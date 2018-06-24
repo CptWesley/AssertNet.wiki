@@ -191,3 +191,59 @@ AssertThat("Hello world!").DoesNotEndWith("World!");             // passes.
 AssertThat("Hello world!").DoesNotEndWithIgnoringCase("World!"); // fails.
 ```
 </p></details>
+
+<details><summary>IsEmpty()</summary><p>
+
+###### Description
+Checks if a string does not contain any characters.
+
+###### Examples
+
+```cs
+AssertThat("").IsEmpty();             // passes.
+AssertThat("Hello world!").IsEmpty(); // fails.
+```
+</p></details>
+
+<details><summary>IsNotEmpty()</summary><p>
+
+###### Description
+Checks if a string contains any characters.
+
+###### Examples
+
+```cs
+AssertThat("Hello world!").IsNotEmpty(); // passes.
+AssertThat("").IsNotEmpty();             // fails.
+```
+</p></details>
+
+<details><summary>IsNullOrEmpty()</summary><p>
+
+###### Description
+Checks if a string is either null or empty.
+
+###### Examples
+
+```cs
+string str = null;
+AssertThat(str).IsNullOrEmpty(); // passes.
+AssertThat("").IsNullOrEmpty();  // passes.
+AssertThat("a").IsNullOrEmpty(); // fails.
+```
+</p></details>
+
+<details><summary>IsNotNullOrEmpty()</summary><p>
+
+###### Description
+Checks if a string is not null and not empty.
+
+###### Examples
+
+```cs
+string str = null;
+AssertThat("a").IsNotNullOrEmpty(); // passes.
+AssertThat(str).IsNotNullOrEmpty(); // fails.
+AssertThat("").IsNotNullOrEmpty();  // fails.
+```
+</p></details>
