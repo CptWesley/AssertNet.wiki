@@ -1,8 +1,9 @@
 **Home**
 
 ### Subcategories
-* [[Installation]]
 * [[Getting started]]
+  * [[Installation]]
+  * [[Your first assertion]]
 * [[Assertions]]
   * [[Object assertions]]
     * [[Enumerable assertions]]
