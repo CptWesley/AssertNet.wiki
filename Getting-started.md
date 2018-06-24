@@ -7,8 +7,7 @@ This page will describe how you can start working with AssertNET.
 Start of by making sure you have read [[Installation]].
 
 ### Usage
-Grab one of the available version mentioned in the __Downloads__ section above.  
-Add the following line to the test files where you intend to use _AssertNET_ depending on your version:  
+Depending on the package selected add one of the following line to the top of your file:
 For xUnit:  
 ```cs
 using static AssertNet.Xunit.Assertions;
