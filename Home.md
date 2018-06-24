@@ -10,7 +10,7 @@
     * [[String assertions]]
     * [[Numeric assertions]]
     * [[Boolean assertions]]
-  * [[Invocation assertions]]
+  * [[Exception assertions]]
   * [[Mock assertions]]
 * [[Extension]]
   * [[Custom assertions]]
