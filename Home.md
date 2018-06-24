@@ -10,3 +10,6 @@
     * [[String assertions]]
     * [[Numeric assertions]]
     * [[Boolean assertions]]
+* [[Extension]]
+  * [[Custom assertions]]
+  * [[Support new framework]]
