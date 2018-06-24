@@ -1,4 +1,4 @@
-[[Home]] > [[Assertions]] > **Invocation assertions**
+[[Home]] > [[Assertions]] > **Exception assertions**
 
 ### Introduction
 This page will contain documentation for all assertions made about invocations.
