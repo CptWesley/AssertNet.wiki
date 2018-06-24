@@ -188,3 +188,15 @@ Checks whether an object satisfies a certain condition.
 AssertThat(4).Satisfies(x => x > 0);
 ```
 </p></details>
+
+<details><summary>DoesNotSatisfy(Func&lt;TTarget, bool&gt;)</summary><p>
+
+###### Description
+Checks whether an object does not satisfy a given condition.
+
+###### Examples
+
+```cs
+AssertThat(4).Satisfies(x => x == 0);
+```
+</p></details>
