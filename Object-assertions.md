@@ -39,3 +39,30 @@ Checks that two objects are not equal.
 AssertThat(1).IsNotEqualTo(2);
 ```
 </p></details>
+
+<details><summary>IsSameAs(object)</summary><p>
+
+###### Description
+Checks that two objects are the same object.
+
+###### Examples
+
+```cs
+StringBuilder sb = new StringBuilder();
+AssertThat(sb).IsSameAs(sb);
+```
+</p></details>
+
+<details><summary>IsNotSameAs(object)</summary><p>
+
+###### Description
+Checks that two objects are not the same object.
+
+###### Examples
+
+```cs
+StringBuilder sb1 = new StringBuilder();
+StringBuilder sb2 = new StringBuilder();
+AssertThat(sb1).IsNotSameAs(sb2);
+```
+</p></details>
