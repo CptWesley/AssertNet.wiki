@@ -66,3 +66,87 @@ StringBuilder sb2 = new StringBuilder();
 AssertThat(sb1).IsNotSameAs(sb2);
 ```
 </p></details>
+
+<details><summary>IsNull()</summary><p>
+
+###### Description
+Checks that an object is null.
+
+###### Examples
+
+```cs
+string str = null;
+AssertThat(str).IsNull();
+```
+</p></details>
+
+<details><summary>IsNotNull()</summary><p>
+
+###### Description
+Checks that an object is not null.
+
+###### Examples
+
+```cs
+string str = "Hello world!";
+AssertThat(str).IsNotNull();
+```
+</p></details>
+
+<details><summary>IsInstanceOf(Type)</summary><p>
+
+###### Description
+Checks whether an object is an instance of a given type.
+
+###### Examples
+
+```cs
+string str = "Hello world!";
+Type type = str.GetType();
+AssertThat(str).IsInstanceOf(type);
+AssertThat(str).IsInstanceOf<string>();
+```
+</p></details>
+
+<details><summary>IsNotInstanceOf(Type)</summary><p>
+
+###### Description
+Checks whether an object is not an instance of a given type.
+
+###### Examples
+
+```cs
+string str = "Hello world!";
+Type type = 5.GetType();
+AssertThat(str).IsNotInstanceOf(type);
+AssertThat(str).IsNotInstanceOf<int>();
+```
+</p></details>
+
+<details><summary>IsExactlyInstanceOf(Type)</summary><p>
+
+###### Description
+Checks whether an object is an instance of an exact type.
+
+###### Examples
+
+```cs
+IEnumerable<int> ints = new List<int>();
+AssertThat(str).IsExactlyInstanceOf(typeof(List<int>));
+AssertThat(str).IsExactlyInstanceOf<List<int>>();
+```
+</p></details>
+
+<details><summary>IsNotExactlyInstanceOf(Type)</summary><p>
+
+###### Description
+Checks whether an object is not an exact instance of a given type.
+
+###### Examples
+
+```cs
+IEnumerable<int> ints = new List<int>();
+AssertThat(str).IsNotExactlyInstanceOf(typeof(IEnumerable<int>));
+AssertThat(str).IsNotExactlyInstanceOf<IEnumerable<int>>();
+```
+</p></details>
