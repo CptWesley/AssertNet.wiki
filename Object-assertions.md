@@ -16,16 +16,26 @@ Using these assertions requires **one** of the following packages to be installe
 - [AssertNet.MSTest](https://www.nuget.org/packages/AssertNet.MSTest/)
 
 ### Assertions
-#### IsEqualTo(object)
+<details><summary>IsEqualTo(object)</summary><p>
+
+###### Description
 Checks that two objects are equal.
+
 ###### Examples
+
 ```cs
 AssertThat(5).IsEqualTo(5);
 ```
+</p></details>
 
-#### IsNotEqualTo(object)
+<details><summary>IsNotEqualTo(object)</summary><p>
+
+###### Description
 Checks that two objects are not equal.
+
 ###### Examples
+
 ```cs
-AssertThat(5).IsNotEqualTo(3);
+AssertThat(1).IsNotEqualTo(2);
 ```
+</p></details>
