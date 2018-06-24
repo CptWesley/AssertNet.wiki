@@ -21,4 +21,4 @@ If you want to add your own assertions which can directly be used using AssertNE
 ### Installation
 If you have decided which package(s) you need, you can install them manually into your project or through Visual Studio by clicking _Project > Manage NuGet Packages... > Browse_ and searching for _AssertNet_ and installing your desired package.
 
-**Continue reading:** [[Getting started]]
+**Continue reading:** [[Your first assertion]]
