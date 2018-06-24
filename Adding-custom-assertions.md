@@ -1,0 +1,1 @@
+It is currently possible to add custom assertions to the AssertNET framework.
