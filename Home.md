@@ -1,6 +1,9 @@
 **Home**
 
 ### Subcategories
-
-
-Welcome to the AssertNET wiki!
+* [[Assertions]]
+  * [[Object assertions]]
+    * [[Enumerable assertions]]
+    * [[String assertions]]
+    * [[Numeric assertions]]
+    * [[Boolean assertions]]
