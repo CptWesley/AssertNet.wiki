@@ -197,6 +197,6 @@ Checks whether an object does not satisfy a given condition.
 ###### Examples
 
 ```cs
-AssertThat(4).Satisfies(x => x == 0);
+AssertThat(4).DoesNotSatisfy(x => x == 0);
 ```
 </p></details>
