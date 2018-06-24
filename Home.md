@@ -1,6 +1,7 @@
 **Home**
 
 ### Subcategories
+* [[Getting started]]
 * [[Assertions]]
   * [[Object assertions]]
     * [[Enumerable assertions]]
