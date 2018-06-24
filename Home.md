@@ -1,6 +1,7 @@
 **Home**
 
 ### Subcategories
+* [[Installation]]
 * [[Getting started]]
 * [[Assertions]]
   * [[Object assertions]]
