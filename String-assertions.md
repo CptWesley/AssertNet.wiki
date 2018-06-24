@@ -8,3 +8,186 @@ Using these assertions requires **one** of the following packages to be installe
 - [AssertNet.Xunit](https://www.nuget.org/packages/AssertNet.Xunit/)
 - [AssertNet.NUnit](https://www.nuget.org/packages/AssertNet.NUnit/)
 - [AssertNet.MSTest](https://www.nuget.org/packages/AssertNet.MSTest/)
+
+### Assertions
+<details><summary>Contains(string)</summary><p>
+
+###### Description
+Checks if a string contains a given substring.
+
+###### Examples
+
+```cs
+AssertThat("Hello world!").Contains("world"); // passes.
+AssertThat("Hello world!").Contains("Bye");   // fails.
+```
+</p></details>
+
+<details><summary>DoesNotContain(string)</summary><p>
+
+###### Description
+Checks if a string does not contain a given substring.
+
+###### Examples
+
+```cs
+AssertThat("Hello world!").DoesNotContain("Bye");   // passes.
+AssertThat("Hello world!").DoesNotContain("world"); // fails.
+```
+</p></details>
+
+<details><summary>ContainsIgnorningCase(string)</summary><p>
+
+###### Description
+Checks if a string contains a given substring in a case-insensitive manner.
+
+###### Examples
+
+```cs
+AssertThat("Hello world!").ContainsIgnorningCase("World"); // passes.
+AssertThat("Hello world!").Contains("World"); // fails.
+```
+</p></details>
+
+<details><summary>DoesNotContainIgnorningCase(string)</summary><p>
+
+###### Description
+Checks if a string does not contain a given substring in a case-insensitive manner.
+
+###### Examples
+
+```cs
+AssertThat("Hello world!").DoesNotContain("World");              // passes.
+AssertThat("Hello world!").DoesNotContainIgnorningCase("World"); // fails.
+```
+</p></details>
+
+<details><summary>ContainsPattern(string)</summary><p>
+
+###### Description
+Checks if a string contains a given pattern.
+
+###### Examples
+
+```cs
+AssertThat("Hello world!").ContainsPattern(@".+");     // passes.
+AssertThat("Hello world!").ContainsPattern(@"[0-9]+"); // fails.
+```
+</p></details>
+
+<details><summary>DoesNotContainPattern(string)</summary><p>
+
+###### Description
+Checks if a string does not contain a given pattern.
+
+###### Examples
+
+```cs
+AssertThat("Hello world!").DoesNotContainPattern(@"[0-9]+"); // passes.
+AssertThat("Hello world!").DoesNotContainPattern(@".+");     // fails.
+```
+</p></details>
+
+<details><summary>StartsWith(string)</summary><p>
+
+###### Description
+Checks if a string starts with a given substring.
+
+###### Examples
+
+```cs
+AssertThat("Hello world!").StartsWith("Hello"); // passes.
+AssertThat("Hello world!").StartsWith("world"); // fails.
+```
+</p></details>
+
+<details><summary>DoesNotStartWith(string)</summary><p>
+
+###### Description
+Checks if a string does not start with a given substring.
+
+###### Examples
+
+```cs
+AssertThat("Hello world!").DoesNotStartWith("fbjnd"); // passes.
+AssertThat("Hello world!").DoesNotStartWith("Hello"); // fails.
+```
+</p></details>
+
+<details><summary>StartsWithIgnoringCase(string)</summary><p>
+
+###### Description
+Checks if a string starts with a given substring in a case-insensitive manner.
+
+###### Examples
+
+```cs
+AssertThat("Hello world!").StartsWithIgnoringCase("hello"); // passes.
+AssertThat("Hello world!").StartsWith("hello");             // fails.
+```
+</p></details>
+
+<details><summary>DoesNotStartWithIgnoringCase(string)</summary><p>
+
+###### Description
+Checks if a string does not start with a given substring in a case-insensitive manner.
+
+###### Examples
+
+```cs
+AssertThat("Hello world!").DoesNotStartWith("hello");             // passes.
+AssertThat("Hello world!").DoesNotStartWithIgnoringCase("hello"); // fails.
+```
+</p></details>
+
+<details><summary>EndsWith(string)</summary><p>
+
+###### Description
+Checks if a string ends with a given substring.
+
+###### Examples
+
+```cs
+AssertThat("Hello world!").EndsWith("world!"); // passes.
+AssertThat("Hello world!").EndsWith("Hello");  // fails.
+```
+</p></details>
+
+<details><summary>DoesNotEndWith(string)</summary><p>
+
+###### Description
+Checks if a string does not end with a given substring.
+
+###### Examples
+
+```cs
+AssertThat("Hello world!").DoesNotEndWith("Hello");  // passes.
+AssertThat("Hello world!").DoesNotEndWith("world!"); // fails.
+```
+</p></details>
+
+<details><summary>EndsWithIgnoringCase(string)</summary><p>
+
+###### Description
+Checks if a string ends with a given substring in a case-insensitive manner.
+
+###### Examples
+
+```cs
+AssertThat("Hello world!").EndsWithIgnoringCase("World!"); // passes.
+AssertThat("Hello world!").EndsWith("World!");             // fails.
+```
+</p></details>
+
+<details><summary>DoesNotEndWithIgnoringCase(string)</summary><p>
+
+###### Description
+Checks if a string does not end with a given substring in a case-insensitive manner.
+
+###### Examples
+
+```cs
+AssertThat("Hello world!").DoesNotEndWith("World!");             // passes.
+AssertThat("Hello world!").DoesNotEndWithIgnoringCase("World!"); // fails.
+```
+</p></details>
