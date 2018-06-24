@@ -147,3 +147,32 @@ AssertThat(10).IsInRange(0, 10); // passes.
 AssertThat(11).IsInRange(0, 10); // fails.
 ```
 </p></details>
+
+<details><summary>IsNotInRange(double, double)</summary><p>
+
+###### Description
+Checks if a numeric value is not within a given range. The range given is inclusive.
+
+###### Examples
+
+```cs
+AssertThat(11).IsNotInRange(0, 10); // passes.
+AssertThat(-1).IsNotInRange(0, 10); // passes.
+AssertThat(5).IsNotInRange(0, 10);  // fails.
+AssertThat(0).IsNotInRange(0, 10);  // fails.
+AssertThat(10).IsNotInRange(0, 10); // fails.
+```
+</p></details>
+
+<details><summary>IsEqualTo(double, double)</summary><p>
+
+###### Description
+Checks if a numeric value is equal to another numeric value given a certain margin.
+
+###### Examples
+
+```cs
+AssertThat(12).IsEqualTo(10, 2); // passes.
+AssertThat(12).IsEqualTo(10, 1); // fails.
+```
+</p></details>
