@@ -200,3 +200,75 @@ Checks whether an object does not satisfy a given condition.
 AssertThat(4).DoesNotSatisfy(x => x == 0);
 ```
 </p></details>
+
+<details><summary>HasHashCode(int)</summary><p>
+
+###### Description
+Checks whether an object has a given hash code.
+
+###### Examples
+
+```cs
+AssertThat(4).HasHashCode(4); // Passes.
+AssertThat(4).HasHashCode(3); // Fails.
+```
+</p></details>
+
+<details><summary>DoesNotHaveHashCode(int)</summary><p>
+
+###### Description
+Checks whether an object does not have a given hash code.
+
+###### Examples
+
+```cs
+AssertThat(4).DoesNotHaveHashCode(4); // Fails.
+AssertThat(4).DoesNotHaveHashCode(3); // Passes.
+```
+</p></details>
+
+<details><summary>HasSameHashCodeAs(object)</summary><p>
+
+###### Description
+Checks whether two objects have the same hash code.
+
+###### Examples
+
+```cs
+string obj1 = "hello";
+string obj2 = "hello";
+string obj3 = "world";
+AssertThat(obj1).HasSameHashCodeAs(obj2); // Passes.
+AssertThat(obj1).DoesNotHaveHashCode(obj3); // Fails.
+```
+</p></details>
+
+<details><summary>DoesNotHaveSameHashCodeAs(object)</summary><p>
+
+###### Description
+Checks that two objects don't have the same hash code.
+
+###### Examples
+
+```cs
+string obj1 = "hello";
+string obj2 = "hello";
+string obj3 = "world";
+AssertThat(obj1).DoesNotHaveSameHashCodeAs(obj2); // Fails.
+AssertThat(obj1).DoesNotHaveSameHashCodeAs(obj3); // Passes.
+```
+</p></details>
+
+<details><summary>ToStringYields(object)</summary><p>
+
+###### Description
+Checks that two objects don't have the same hash code.
+
+###### Examples
+
+```cs
+int obj = 42;
+AssertThat(obj).ToStringYields("42"); // Passes.
+AssertThat(obj).ToStringYields("43"); // Fails.
+```
+</p></details>
