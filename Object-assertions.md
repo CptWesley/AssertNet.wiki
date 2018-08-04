@@ -239,7 +239,7 @@ string obj1 = "hello";
 string obj2 = "hello";
 string obj3 = "world";
 AssertThat(obj1).HasSameHashCodeAs(obj2); // Passes.
-AssertThat(obj1).DoesNotHaveHashCode(obj3); // Fails.
+AssertThat(obj1).HasSameHashCodeAs(obj3); // Fails.
 ```
 </p></details>
 
