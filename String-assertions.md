@@ -10,6 +10,32 @@ Using these assertions requires **one** of the following packages to be installe
 - [AssertNet.MSTest](https://www.nuget.org/packages/AssertNet.MSTest/)
 
 ### Assertions
+<details><summary>IsEqualToIgnoringCase(string)</summary><p>
+
+###### Description
+Checks if a string is equal to a different string when ignoring cases.
+
+###### Examples
+
+```cs
+AssertThat("Hello world!").IsEqualToIgnoringCase("hello world!"); // passes.
+AssertThat("Hello world!").IsEqualToIgnoringCase("hello mars!");   // fails.
+```
+</p></details>
+
+<details><summary>IsNotEqualToIgnoringCase(string)</summary><p>
+
+###### Description
+Checks if a string is not equal to a different string when ignoring cases.
+
+###### Examples
+
+```cs
+AssertThat("Hello world!").IsNotEqualToIgnoringCase("hello mars!"); // passes.
+AssertThat("Hello world!").IsNotEqualToIgnoringCase("hello world!");   // fails.
+```
+</p></details>
+
 <details><summary>Contains(string)</summary><p>
 
 ###### Description
