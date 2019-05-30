@@ -8,17 +8,8 @@ Start of by making sure you have read [[Installation]] page.
 
 ### Usage
 Depending on the package selected add one of the following line to the top of your file:  
-For xUnit:  
 ```cs
-using static AssertNet.Xunit.Assertions;
-```  
-For NUnit:  
-```cs
-using static AssertNet.NUnit.Assertions;
-```  
-For MSTest:  
-```cs
-using static AssertNet.MSTest.Assertions;
+using static AssertNet.Assertions;
 ```  
 For Moq:  
 ```cs
