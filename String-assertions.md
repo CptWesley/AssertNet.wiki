@@ -4,7 +4,7 @@
 This page will contain documentation for all assertions made about strings. These assertions extend the assertions found at the [[Object assertions]] page.
 
 ### Requirements
-Using these assertions requires the following package to be installed in your project: [AssertNet](https://www.nuget.org/packages/AssertNet/) [![NuGet](https://img.shields.io/nuget/v/AssertNet.svg)](https://www.nuget.org/packages/AssertNet/)  
+Using these assertions requires the following package to be installed in your project: [![AssertNet](https://img.shields.io/nuget/v/AssertNet.svg)](https://www.nuget.org/packages/AssertNet/)  
 
 ### Assertions
 <details><summary>IsEqualToIgnoringCase(string)</summary><p>
