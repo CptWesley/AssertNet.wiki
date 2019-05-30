@@ -11,7 +11,7 @@ This page shall contain documentation for all assertions made about objects.
 
 ### Requirements
 Using these assertions requires **one** of the following packages to be installed in your project:
-- [![NuGet](https://img.shields.io/nuget/v/AssertNet.svg)](https://www.nuget.org/packages/AssertNet/)  
+[![NuGet](https://img.shields.io/nuget/v/AssertNet.svg)](https://www.nuget.org/packages/AssertNet/)  
 
 ### Assertions
 <details><summary>IsEqualTo(object)</summary><p>
