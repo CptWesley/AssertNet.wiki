@@ -48,7 +48,9 @@ Checks that no other invocations or assignments have been performed.
 ```cs
 Mock<IMockable> mock = new Mock<IMockable>();
 mock.Object.Val = 368;
-AssertThat(mock).HasAssigned(x => x.Val = 368).Once().HasNotPerformedOtherInvocations(); // passes.
+AssertThat(mock)
+        .HasAssigned(x => x.Val = 368).Once()
+        .HasNotPerformedOtherInvocations(); // passes.
 ```
 </p></details>
 
