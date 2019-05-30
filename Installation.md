@@ -4,15 +4,14 @@
 This page will describe all available packages.
 
 ### Packages
-[AssertNet.Xunit](https://www.nuget.org/packages/AssertNet.Xunit/)  
-[AssertNet.NUnit](https://www.nuget.org/packages/AssertNet.NUnit/)  
-[AssertNet.MSTest](https://www.nuget.org/packages/AssertNet.MSTest/)  
+[AssertNet](https://www.nuget.org/packages/AssertNet/)  
 [AssertNet.Moq](https://www.nuget.org/packages/AssertNet.Moq/)  
 [AssertNet.Core](https://www.nuget.org/packages/AssertNet.Core/)  
   
 ### Use cases
 ##### Testing frameworks
-There exist 3 packages dedicated to bringing support for AssertNET assertions to testing frameworks, these are: [AssertNet.Xunit](https://www.nuget.org/packages/AssertNet.Xunit/), [AssertNet.NUnit](https://www.nuget.org/packages/AssertNet.NUnit/) and [AssertNet.MSTest](https://www.nuget.org/packages/AssertNet.MSTest/). Use one of these if you simply want to write tests using AssertNET.
+Since version 2.0.0 we merged all seperate framework specific packages into one package: [AssertNet](https://www.nuget.org/packages/AssertNet/).
+
 ##### Moq
 Currently we support 1 mocking framework: Moq. If you want to write AssertNET assertions for Moq you should use the [AssertNet.Moq](https://www.nuget.org/packages/AssertNet.Moq/) package.
 ##### Extension
