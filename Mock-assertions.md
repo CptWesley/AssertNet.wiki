@@ -42,7 +42,7 @@ AssertThat(mock).HasAssigned(x => x.Val = 3).Exactly(2); // fails.
 <details><summary>HasNotPerformedOtherInvocations()</summary><p>
 
 ###### Description
-Checks that no other invocations or assignments have been performed.
+Checks that no other invocations or assignments have been performed besides the ones already checked.
 
 ###### Examples
 ```cs
