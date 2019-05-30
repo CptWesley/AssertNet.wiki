@@ -10,7 +10,7 @@ This page will describe all available packages.
   
 ### Use cases
 ##### Testing frameworks
-Since version 2.0.0 we merged all seperate framework specific packages into one package: [AssertNet](https://www.nuget.org/packages/AssertNet/).
+Since version 2.0.0 we merged all seperate framework specific packages into one package: [AssertNet](https://www.nuget.org/packages/AssertNet/). Use this package if you simply want to write assertions.
 
 ##### Moq
 Currently we support 1 mocking framework: Moq. If you want to write AssertNET assertions for Moq you should use the [AssertNet.Moq](https://www.nuget.org/packages/AssertNet.Moq/) package.
