@@ -37,6 +37,36 @@ AssertThat(1).IsNotEqualTo(2);
 ```
 </p></details>
 
+<details><summary>IsEquivalentTo(object)</summary><p>
+
+###### Description
+Checks that two objects are equivalent (performs a recursive deep equality-check on the object).
+
+###### Examples
+
+```cs
+Random a = new Random(400);
+Random b = new Random(400);
+AssertThat(a).IsEquivalentTo(b); // Passes.
+```
+</p></details>
+
+<details><summary>IsNotEquivalentTo(object)</summary><p>
+
+###### Description
+Checks that two objects are not equivalent (performs a recursive deep equality-check on the object).
+
+###### Examples
+
+```cs
+Random a = new Random(400);
+Random b = new Random(400);
+AssertThat(a).IsNotEquivalentTo(b); // Fails.
+a.Next();
+AssertThat(a).IsNotEquivalentTo(b); // Passes.
+```
+</p></details>
+
 <details><summary>IsSameAs(object)</summary><p>
 
 ###### Description
